@@ -6,6 +6,7 @@ import com.agencias.service.AgenciaService;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.responses.ApiResponse;
 import io.swagger.v3.oas.annotations.responses.ApiResponses;
+import io.swagger.v3.oas.annotations.security.SecurityRequirement;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.http.ResponseEntity;
@@ -15,6 +16,7 @@ import java.util.Map;
 
 @RestController
 @RequestMapping("/desafio")
+@SecurityRequirement(name = "bearerAuth")
 public class AgenciaController {
 
     private static final Logger log = LoggerFactory.getLogger(AgenciaController.class);
